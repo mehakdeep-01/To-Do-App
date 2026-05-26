@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, pink, #764ba2);
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  margin-top: 60px;
+  color: white;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+h1 
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+.input-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  width: 180px;
+}
+
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #00c6ff;
+  color: white;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #0072ff;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  color: black;
+  padding: 12px;
+  margin: 10px auto;
+  width: 340px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  gap: 10px;
+}
+
+li.alarm-active {
+  background: #ff6b6b;
+  color: white;
+  animation: alarm-ring 0.5s infinite;
+  box-shadow: 0 0 20px rgba(255, 107, 107, 0.8);
+}
+
+@keyframes alarm-ring {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+li span {
+  text-align: left;
+}
+
+.task-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.task-text {
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.done .task-text {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.time-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.set-date {
+  font-weight: bold;
+  color: #9c27b0;
+  background: #f3e5f5;
+  padding: 3px 8px;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.set-time {
+  font-weight: bold;
+  color: #3498db;
+  background: #e3f2fd;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.countdown {
+  font-weight: bold;
+  color: #e74c3c;
+  background: #ffebee;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+li button {
+  background: red;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+li button:hover {
+  background: darkred;
+}
+
+.dismiss-alarm {
+  background: #2ecc71 !important;
+  padding: 8px 12px !important;
+  font-weight: bold;
+  animation: pulse 1s infinite;
+}
+
+.dismiss-alarm:hover {
+  background: #27ae60 !important;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
